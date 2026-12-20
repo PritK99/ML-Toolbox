@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320">
-<rect width="640" height="320" fill="#eef2f7"/>
-<g fill="none" stroke="#2c5d8a" stroke-width="3">
-<path d="M20 240 C 140 40, 260 40, 320 160 S 500 280, 620 80"/></g>
-<g fill="#2c5d8a"><circle cx="20" cy="240" r="6"/><circle cx="320" cy="160" r="6"/><circle cx="620" cy="80" r="6"/></g>
-<text x="320" y="300" font-family="Georgia, serif" font-size="18" text-anchor="middle" fill="#334">Example figure — replace with your own</text>
-</svg>
