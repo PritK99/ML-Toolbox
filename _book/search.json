@@ -1,0 +1,204 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "My Book Title",
+    "section": "",
+    "text": "Preface\nWelcome! This page is the landing page of your book. Replace this text with your preface: who the book is for, what it covers, and how to read it.",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "index.html#about-this-book",
+    "href": "index.html#about-this-book",
+    "title": "My Book Title",
+    "section": "About this Book",
+    "text": "About this Book\nEach chapter lives in its own .qmd file. The order of chapters and the grouping into parts is set in _quarto.yml.\n\n\nMargin notes like this one are written with a .column-margin block.",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "index.html#how-to-use-this-book",
+    "href": "index.html#how-to-use-this-book",
+    "title": "My Book Title",
+    "section": "How to Use this Book",
+    "text": "How to Use this Book\n\nUse the sidebar on the left to move between chapters.\nUse the search box to find a topic.\nClick a figure to enlarge it.\nToggle light and dark mode with the switch at the top.",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "notation.html",
+    "href": "notation.html",
+    "title": "Notation",
+    "section": "",
+    "text": "A reference table of the symbols used throughout the book.\n\n\n\nSymbol\nMeaning\n\n\n\n\n\\(x\\)\na scalar\n\n\n\\(\\mathbf{x}\\)\na vector\n\n\n\\(\\mathbf{A}\\)\na matrix\n\n\n\\(\\mathbf{A}^\\top\\)\ntranspose of \\(\\mathbf{A}\\)\n\n\n\\(\\nabla f\\)\ngradient of \\(f\\)",
+    "crumbs": [
+      "Notation"
+    ]
+  },
+  {
+    "objectID": "part_one.html",
+    "href": "part_one.html",
+    "title": "Part One: Foundations",
+    "section": "",
+    "text": "A one-paragraph introduction to this part of the book. Part pages appear in the sidebar as group headings and are listed in _quarto.yml under part:.",
+    "crumbs": [
+      "Part One: Foundations"
+    ]
+  },
+  {
+    "objectID": "chapter_intro.html",
+    "href": "chapter_intro.html",
+    "title": "1  Introduction",
+    "section": "",
+    "text": "1.1 Why this Chapter\nThis is a regular chapter. Chapters are numbered automatically, and so are sections, figures, equations and tables.\nSee Chapter 2 for a tour of everything you can put on a page.",
+    "crumbs": [
+      "Part One: Foundations",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "chapter_intro.html#summary",
+    "href": "chapter_intro.html#summary",
+    "title": "1  Introduction",
+    "section": "1.2 Summary",
+    "text": "1.2 Summary\n\nChapters are .qmd files.\nAdd a new chapter by creating a file and listing it in _quarto.yml.",
+    "crumbs": [
+      "Part One: Foundations",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "chapter_example.html",
+    "href": "chapter_example.html",
+    "title": "2  A Tour of Features",
+    "section": "",
+    "text": "2.1 Math\nThis chapter shows each building block once, so you can copy it into your own chapters.\nInline math looks like \\(f(x) = x^2\\). Numbered display equations get a label so you can refer to them:\n\\[\n\\mathbf{y} = \\mathbf{A}\\mathbf{x} + \\mathbf{b}\n\\tag{2.1}\\]\nEquation 2.1 is a linear system.",
+    "crumbs": [
+      "Part One: Foundations",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>A Tour of Features</span>"
+    ]
+  },
+  {
+    "objectID": "chapter_example.html#figures",
+    "href": "chapter_example.html#figures",
+    "title": "2  A Tour of Features",
+    "section": "2.2 Figures",
+    "text": "2.2 Figures\n\n\n\n\n\n\nFigure 2.1: A figure with its caption in the margin. Click it to enlarge.\n\n\n\nFigure 2.1 is referenced like this and numbered automatically.",
+    "crumbs": [
+      "Part One: Foundations",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>A Tour of Features</span>"
+    ]
+  },
+  {
+    "objectID": "chapter_example.html#margin-notes-and-asides",
+    "href": "chapter_example.html#margin-notes-and-asides",
+    "title": "2  A Tour of Features",
+    "section": "2.3 Margin Notes and Asides",
+    "text": "2.3 Margin Notes and Asides\n\n\nThis note sits in the right margin, next to the paragraph it belongs to.\n1 Because reference-location: margin is set in _quarto.yml.Footnotes also appear in the margin.1",
+    "crumbs": [
+      "Part One: Foundations",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>A Tour of Features</span>"
+    ]
+  },
+  {
+    "objectID": "chapter_example.html#citations",
+    "href": "chapter_example.html#citations",
+    "title": "2  A Tour of Features",
+    "section": "2.4 Citations",
+    "text": "2.4 Citations\nCite a source with its BibTeX key, like this (Knuth 1984). The full reference shows up in the margin and on the References page.\n\nKnuth, Donald E. 1984. The TeXbook. Addison-Wesley.",
+    "crumbs": [
+      "Part One: Foundations",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>A Tour of Features</span>"
+    ]
+  },
+  {
+    "objectID": "chapter_example.html#callouts",
+    "href": "chapter_example.html#callouts",
+    "title": "2  A Tour of Features",
+    "section": "2.5 Callouts",
+    "text": "2.5 Callouts\n\n\n\n\n\n\nNoteDefinition\n\n\n\nA callout box is good for definitions, key ideas or warnings.\n\n\n\n\n\n\n\n\nTipExercise (click to expand)\n\n\n\n\n\nCollapsible callouts work well for exercises and solutions.",
+    "crumbs": [
+      "Part One: Foundations",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>A Tour of Features</span>"
+    ]
+  },
+  {
+    "objectID": "chapter_example.html#tables",
+    "href": "chapter_example.html#tables",
+    "title": "2  A Tour of Features",
+    "section": "2.6 Tables",
+    "text": "2.6 Tables\n\n\n\n\n\n\nMethod\nAccuracy\nSpeed\n\n\n\n\nBaseline\n72%\nfast\n\n\nOurs\n85%\nmedium\n\n\n\n\n\nTable 2.1: An example table.\n\n\n\nTable 2.1 is referenced like this.",
+    "crumbs": [
+      "Part One: Foundations",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>A Tour of Features</span>"
+    ]
+  },
+  {
+    "objectID": "chapter_example.html#code",
+    "href": "chapter_example.html#code",
+    "title": "2  A Tour of Features",
+    "section": "2.7 Code",
+    "text": "2.7 Code\nimport numpy as np\nx = np.linspace(0, 1, 5)\nprint(x ** 2)",
+    "crumbs": [
+      "Part One: Foundations",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>A Tour of Features</span>"
+    ]
+  },
+  {
+    "objectID": "chapter_example.html#interactive-demos",
+    "href": "chapter_example.html#interactive-demos",
+    "title": "2  A Tour of Features",
+    "section": "2.8 Interactive Demos",
+    "text": "2.8 Interactive Demos\nPut a self-contained HTML file in demos/ and embed it:",
+    "crumbs": [
+      "Part One: Foundations",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>A Tour of Features</span>"
+    ]
+  },
+  {
+    "objectID": "chapter_example.html#a-colab-button",
+    "href": "chapter_example.html#a-colab-button",
+    "title": "2  A Tour of Features",
+    "section": "2.9 A Colab Button",
+    "text": "2.9 A Colab Button\nOpen notebook in Colab",
+    "crumbs": [
+      "Part One: Foundations",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>A Tour of Features</span>"
+    ]
+  },
+  {
+    "objectID": "part_two.html",
+    "href": "part_two.html",
+    "title": "Part Two: Going Further",
+    "section": "",
+    "text": "A one-paragraph introduction to the second part.",
+    "crumbs": [
+      "Part Two: Going Further"
+    ]
+  },
+  {
+    "objectID": "chapter_next.html",
+    "href": "chapter_next.html",
+    "title": "3  Next Steps",
+    "section": "",
+    "text": "An empty chapter ready for your content. You can refer back to earlier chapters, for example Chapter 1.",
+    "crumbs": [
+      "Part Two: Going Further",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Next Steps</span>"
+    ]
+  },
+  {
+    "objectID": "references.html",
+    "href": "references.html",
+    "title": "References",
+    "section": "",
+    "text": "Knuth, Donald E. 1984. The TeXbook.\nAddison-Wesley.",
+    "crumbs": [
+      "References"
+    ]
+  }
+]

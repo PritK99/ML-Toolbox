@@ -1,0 +1,77 @@
+# A Tour of Features {#sec-example}
+
+This chapter shows each building block once, so you can copy it into your own
+chapters.
+
+## Math
+
+Inline math looks like $f(x) = x^2$. Numbered display equations get a label
+so you can refer to them:
+
+$$
+\mathbf{y} = \mathbf{A}\mathbf{x} + \mathbf{b}
+$$ {#eq-linear}
+
+@eq-linear is a linear system.
+
+## Figures
+
+![A figure with its caption in the margin. Click it to enlarge.](figures/example.svg){#fig-example width=90%}
+
+@fig-example is referenced like this and numbered automatically.
+
+## Margin Notes and Asides
+
+::: {.column-margin}
+This note sits in the right margin, next to the paragraph it belongs to.
+:::
+
+Footnotes also appear in the margin.[^1]
+
+[^1]: Because `reference-location: margin` is set in `_quarto.yml`.
+
+## Citations
+
+Cite a source with its BibTeX key, like this [@knuth1984]. The full
+reference shows up in the margin and on the References page.
+
+## Callouts
+
+::: {.callout-note}
+## Definition
+A callout box is good for definitions, key ideas or warnings.
+:::
+
+::: {.callout-tip collapse="true"}
+## Exercise (click to expand)
+Collapsible callouts work well for exercises and solutions.
+:::
+
+## Tables
+
+| Method | Accuracy | Speed |
+|:--|--:|--:|
+| Baseline | 72% | fast |
+| Ours | 85% | medium |
+
+: An example table. {#tbl-example}
+
+@tbl-example is referenced like this.
+
+## Code
+
+```python
+import numpy as np
+x = np.linspace(0, 1, 5)
+print(x ** 2)
+```
+
+## Interactive Demos
+
+Put a self-contained HTML file in `demos/` and embed it:
+
+<iframe src="demos/example_demo.html" width="100%" height="220" style="border:1px solid #ccc; border-radius:6px;"></iframe>
+
+## A Colab Button
+
+<a class="colab" href="https://colab.research.google.com/" target="_blank">Open notebook in Colab</a>

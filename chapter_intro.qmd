@@ -1,0 +1,13 @@
+# Introduction {#sec-intro}
+
+## Why this Chapter {#sec-intro-why}
+
+This is a regular chapter. Chapters are numbered automatically, and so are
+sections, figures, equations and tables.
+
+See @sec-example for a tour of everything you can put on a page.
+
+## Summary
+
+- Chapters are `.qmd` files.
+- Add a new chapter by creating a file and listing it in `_quarto.yml`.

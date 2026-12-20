@@ -1,0 +1,74 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "My Book Title"
+  subtitle: "A short subtitle"
+  author:
+    - name: Your Name
+  # Change these two once your GitHub repo exists:
+  repo-url: https://github.com/YOUR-USERNAME/YOUR-REPO
+  site-url: https://YOUR-USERNAME.github.io/YOUR-REPO
+  repo-actions: [edit, issue]
+  favicon: figures/favicon.svg
+
+  chapters:
+    - index.qmd
+    - notation.qmd
+    - part: part_one.qmd
+      chapters:
+        - chapter_intro.qmd
+        - chapter_example.qmd
+    - part: part_two.qmd
+      chapters:
+        - chapter_next.qmd
+    - references.qmd
+
+  sidebar:
+    style: "floating"
+    collapse-level: 2
+    border: true
+    search: true
+
+  page-navigation: true
+  sharing: [twitter, linkedin]
+
+  page-footer:
+    left: "Content licensed under [CC-BY](https://creativecommons.org/licenses/by/4.0/)"
+    center: "© 2026 Your Name"
+    right: "Built with [Quarto](https://quarto.org/)"
+
+bibliography: references.bib
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: styles.css
+    fontsize: "16px"
+    linestretch: 1.6
+    mainfont: "Palatino, 'Palatino Linotype', 'Book Antiqua', Georgia, serif"
+    monofont: "Fira Mono, Menlo, monospace"
+    toc-depth: 3
+    anchor-sections: true
+    smooth-scroll: true
+    # Margin-style layout, like the visionbook
+    reference-location: margin
+    citation-location: margin
+    cap-location: margin
+    fig-align: center
+    lightbox: true
+    html-math-method: mathjax
+    # Code blocks
+    code-link: true
+    code-overflow: wrap
+    code-block-bg: true
+    highlight-style: printing
+    grid:
+      gutter-width: 2em
+
+# Anything in demos/ (interactive HTML, etc.) is copied to the site as-is
+resources:
+  - demos/

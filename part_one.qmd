@@ -1,0 +1,4 @@
+# Part One: Foundations {.unnumbered}
+
+A one-paragraph introduction to this part of the book. Part pages appear in
+the sidebar as group headings and are listed in `_quarto.yml` under `part:`.

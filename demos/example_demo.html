@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body { font-family: Georgia, serif; margin: 12px; }
+  canvas { border: 1px solid #ccc; border-radius: 4px; }
+</style>
+</head>
+<body>
+  <label>Frequency: <input id="f" type="range" min="1" max="10" value="3"></label>
+  <br>
+  <canvas id="c" width="560" height="150"></canvas>
+<script>
+  const c = document.getElementById('c'), ctx = c.getContext('2d'), f = document.getElementById('f');
+  function draw() {
+    ctx.clearRect(0, 0, c.width, c.height);
+    ctx.beginPath();
+    for (let x = 0; x < c.width; x++) {
+      const y = 75 - 60 * Math.sin(2 * Math.PI * f.value * x / c.width);
+      x ? ctx.lineTo(x, y) : ctx.moveTo(x, y);
+    }
+    ctx.strokeStyle = '#2c5d8a'; ctx.lineWidth = 2; ctx.stroke();
+  }
+  f.oninput = draw; draw();
+</script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+# Notation {.unnumbered}
+
+A reference table of the symbols used throughout the book.
+
+| Symbol | Meaning |
+|:--|:--|
+| $x$ | a scalar |
+| $\mathbf{x}$ | a vector |
+| $\mathbf{A}$ | a matrix |
+| $\mathbf{A}^\top$ | transpose of $\mathbf{A}$ |
+| $\nabla f$ | gradient of $f$ |

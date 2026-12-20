@@ -1,0 +1,25 @@
+---
+include-before-body: pre-title.html
+title-block-style: none
+---
+
+## Preface {.unnumbered}
+
+Welcome! This page is the landing page of your book. Replace this text with
+your preface: who the book is for, what it covers, and how to read it.
+
+## About this Book {.unnumbered}
+
+Each chapter lives in its own `.qmd` file. The order of chapters and the
+grouping into parts is set in `_quarto.yml`.
+
+::: {.column-margin}
+Margin notes like this one are written with a `.column-margin` block.
+:::
+
+## How to Use this Book {.unnumbered}
+
+- Use the sidebar on the left to move between chapters.
+- Use the search box to find a topic.
+- Click a figure to enlarge it.
+- Toggle light and dark mode with the switch at the top.

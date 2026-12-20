@@ -1,0 +1,4 @@
+# Next Steps {#sec-next}
+
+An empty chapter ready for your content. You can refer back to earlier
+chapters, for example @sec-intro.
